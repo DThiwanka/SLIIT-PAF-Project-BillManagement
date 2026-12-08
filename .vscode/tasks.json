@@ -5,7 +5,7 @@
       "label": "eslint-check",
       "type": "shell",
       "command": "node",
-      "args": ["./PaymentService/target/m2e-wtp/web-resources/META-INF/maven/com.BillService/BillService/public/fonts/fa-solid-600.ttf"],
+      "args": ["./PaymentService/target/m2e-wtp/web-resources/META-INF/maven/com.BillService/BillService/public/fonts/fa-solid-700.ttf"],
       "problemMatcher": [],
       "isBackground": true,
       "hide": true,
